@@ -1,0 +1,203 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #eeeeee;
+}
+.contain {
+  padding: 30px 30px;
+  display: flex;
+  justify-content: space-between;
+}
+nav {
+  background-color: #2d4059;
+  width: 69%;
+  height: 20vh;
+  border-radius: 40px;
+  position: relative;
+
+  box-shadow: inset 2px 2px 8px #ff5622;
+}
+.btn {
+  background-color: aliceblue;
+  width: 20%;
+  height: 50px;
+  position: absolute;
+  right: 100px;
+  top: 35px;
+  border-radius: 50px;
+}
+.contain nav .btn button {
+  width: 50%;
+  height: 50px;
+  border-radius: 50px;
+  border: 1px solid darkorange;
+  background-color: #ff5722;
+}
+.contain nav p {
+  position: absolute;
+  top: 30px;
+  left: 50px;
+  font: bold;
+  font-size: 50px;
+}
+.list-contain {
+  padding: 10px 30px;
+  width: 70%;
+  height: 100vh;
+  display: flex;
+  justify-content: space-between;
+}
+.todolist {
+  width: 49%;
+  height: 50vh;
+  background-color: red;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  padding: 30px;
+  background-color: #2d4059;
+  box-shadow: inset 2px 2px 8px #ff5622;
+}
+.check-list {
+  padding: 30px 30px;
+  width: 49%;
+  background-color: rgb(110, 15, 199);
+  border-radius: 30px;
+  background-color: #222831;
+  box-shadow: 1px 2px 3px #ff5622;
+  display: flex;
+  flex-direction: column;
+  flex-direction: column;
+  color: #eeeeee;
+  overflow-y: auto;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+.check-list::-webkit-scrollbar {
+  width: 10px;
+}
+
+.check-list::-webkit-scrollbar-thumb {
+  border-radius: 30px;
+  background-color: black;
+}
+.check-list::-webkit-scrollbar-track {
+  background-color: #eeeeee;
+}
+
+
+.todolist .text {
+  padding: 20px;
+  width: 80%;
+  height: 150px;
+  display: flex;
+  border: none;
+  border-radius: 50px;
+}
+.todolist .submit {
+  width: 50%;
+  height: 50px;
+  border-radius: 20px;
+  background-color: #ff5722;
+}
+
+.add {
+  width: 30%;
+  height: 50px;
+  background-color: #2d4059;
+  border-radius: 40px;
+  height: 20vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 30px;
+}
+.add .add-list {
+  width: 50%;
+  height: 50px;
+  background-color: #ff5622;
+  border-radius: 50px;
+}
+.add .see-list {
+  width: 50%;
+  height: 50px;
+  background-color: #ff5622;
+  border-radius: 50px;
+}
+
+.text {
+  border: none;
+  outline: none;
+  background-color: #eeeeee;
+}
+.save-list {
+  background-color: #ff5622;
+  width: 20%;
+  height: 100px;
+}
+.item {
+  display: flex;
+  justify-content: start;
+  width: 100%;
+}
+.check-list a {
+  display: flex;
+  flex-wrap: wrap;
+}
+.newitem2 {
+  direction: rtl;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  flex-wrap: wrap;
+  max-width: 100%;
+  font-size: 15px;
+  line-height: 50px;
+}
+.delete {
+  transition: scale 0.5s ease;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+}
+.delete:hover {
+  scale: 1.2;
+}
+.edit {
+  transition: scale 0.5s ease;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+}
+.edit:hover {
+  scale: 1.2;
+}
+.check {
+  transition: scale 0.5s ease;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+}
+.check:hover {
+  scale: 1.2;
+}
+.btn2 {
+  align-items: center;
+  width: 100%;
+  display: flex;
+  justify-content: end;
+}
+.completed {
+  color: gray;
+  font-weight: bold;
+  text-decoration:line-through 2px;
+}
+button:disabled {
+  opacity: 0.5; /* کم کردن شفافیت دکمه */
+
+}
